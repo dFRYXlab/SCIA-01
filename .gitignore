@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production build artifacts
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Test cache and coverage
+coverage/
+.vite/
+*.log
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local reference regeneration environment
+.venv/
+__pycache__/

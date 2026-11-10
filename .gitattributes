@@ -1,0 +1,3 @@
+# Preserve byte-level provenance for the reference inputs and inherited notice.
+*.cif -text
+LICENSES/DIFARYX-MIT.txt -text

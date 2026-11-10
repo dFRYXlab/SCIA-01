@@ -1,0 +1,34 @@
+{
+  "name": "scia-01",
+  "version": "1.0.0",
+  "description": "SCIA-01: Standalone Scientific Characterization Intelligence Agent",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "scia-agent": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "npm run build && node dist/cli.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "scientific-agent",
+    "materials-characterization",
+    "mcp",
+    "scia-01"
+  ],
+  "author": "SCIA-01 Project Team",
+  "private": true,
+  "license": "UNLICENSED"
+}

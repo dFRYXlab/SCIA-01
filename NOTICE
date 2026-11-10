@@ -1,0 +1,18 @@
+SCIA-01
+Attribution and publication provenance
+
+This independent publication snapshot derives selected source files from
+the historical SCIA-01 feature commit
+f234efe03eae4630d049eca56eaefc3eb64a4178.
+
+Inherited DIFARYX software and associated documentation originate from
+thenwrps/DIFARYX-demo at 51ea80d3f55a4062ad33f53414eea4ffa7131dc2.
+Copyright (c) 2026 thenwrps.
+The original MIT copyright and permission notice is reproduced verbatim
+in LICENSES/DIFARYX-MIT.txt. Preserve those terms for inherited portions,
+including the DIFARYX portions of modified files.
+
+Independently owned SCIA-01 contributions are Proprietary / All Rights
+Reserved under the project owner's policy. See LICENSE for scope.
+The COD input records and derived powder reference provenance are
+described in data/cod/README.md and THIRD_PARTY_NOTICES.md.

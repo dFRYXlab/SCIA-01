@@ -1,0 +1,20 @@
+SCIA-01 license scope
+
+Inherited DIFARYX software and associated documentation
+Copyright (c) 2026 thenwrps.
+The original MIT copyright and permission notice is reproduced in
+LICENSES/DIFARYX-MIT.txt. The MIT terms continue to apply to inherited
+DIFARYX material, including the DIFARYX portions of modified or adapted
+files. MIT permissions for that material are preserved.
+
+Independently authored SCIA-01 contributions
+The project owner declares SCIA-01 an independently developed personal
+project. Independently owned SCIA-01 contributions are Proprietary /
+All Rights Reserved. This notice grants no license for those portions.
+The active root package is private and marked UNLICENSED.
+
+Third-party material
+The proprietary policy applies to independently authored SCIA-01
+contributions. Third-party dependencies, scientific reference data and
+visual assets remain subject to their applicable terms. See NOTICE,
+THIRD_PARTY_NOTICES.md and assessment/PRIVATE_PUBLICATION_CLEARANCE.md.
